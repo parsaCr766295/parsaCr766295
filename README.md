@@ -11,3 +11,41 @@
 | ------------- |
 |![ parsaCr7M Dev 's GitHub stats](https://github-readme-stats.vercel.app/api?username=parsaCr766295&theme=dark&show_icons=true)
 |![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=parsaCr766295&langs_count=8)![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=parsaCr766295&layout=compact)![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=parsaCr766295&layout=donut)
+Here are your GitHub repositories:
+
+WebXR & VR Projects:
+
+    A-WebXr-Vr-demo - Test VR WebXR on Unity Old (JavaScript)
+    Test-VR-WebXR-on-three-js - Test VR WebXR on three.js (JavaScript)
+    webxr-experiments
+    WebXRtest-A-Frame - Test VR WebXR on A-Frame (HTML)
+    WebXRtest-babylon-js - Testing WebXR on babylon.js (HTML)
+    WebXRtest-Godot - Test VR WebXR on Godot (JavaScript)
+    WebXRtest-PlayCanvas - Testing WebXR on PlayCanvas (JavaScript)
+    WebXRtest-Unity - Test VR WebXR on Unity (HTML)
+    WebXRtest-Unity6 - Testing VR WebXR on Unity6 (HTML)
+    WebXRtest-WonderlandEngine - Testing WebXR on WonderlandEngine (JavaScript)
+    Python-Code-for-VR-Headset-Interaction (Python)
+
+Minecraft Tools:
+
+    Minecraft-Book-Quill-Converter - Convert text to Minecraft /give commands (Python)
+    Minecraft-Server-Manager-GUI - GUI tool for managing servers (Python)
+
+Network/System Tools:
+
+    ACGDEV-v2ray-ssh-Panel-RC - V2ray/SSH Panel (TypeScript)
+    Bot-splusgroupmanager - Messaging bot for group management (Python)
+
+Games & UI:
+
+    First-Python-Game-Rock-Paper-Scissors (Python)
+    Rock-Paper-Scissors-Game-with-Python-and-Tkinter (Tcl)
+    CTK-Example-Menu-Bar-Test - CustomTkinter Sample (Python)
+
+Other:
+
+    Beesland-360 - Test project (HTML)
+    MTA-SA-AsanCraft-Group-Theme - Theme installer (Python)
+    AsancraftDev
+    glitch (HTML)
